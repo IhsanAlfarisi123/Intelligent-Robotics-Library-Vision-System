@@ -1,57 +1,47 @@
-<<<<<<< HEAD
+# Logs
 *.log
+npm-debug.log
+yarn-error.log
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Environment
 .env
 .env.backup
 .env.production
-.phpactor.json
-.phpunit.result.cache
-/.fleet
-/.idea
-/.nova
-/.phpunit.cache
-/.vscode
-/.zed
-/auth.json
+
+# Laravel
+/vendor
 /node_modules
 /public/build
 /public/hot
 /public/storage
 /storage/*.key
 /storage/pail
-/vendor
+
+# Cache / Testing
+.phpunit.result.cache
+.phpactor.json
+
+# IDE
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+
+# Auth / Config
+auth.json
+
+# Homestead
 Homestead.json
 Homestead.yaml
-Thumbs.db
-=======
-/vendor/
-node_modules/
-npm-debug.log
-yarn-error.log
 
-# Laravel 4 specific
+# Legacy / optional
 bootstrap/compiled.php
 app/storage/
-
-# Laravel 5 & Lumen specific
-public/storage
-public/hot
-
-# Laravel 5 & Lumen specific with changed public path
 public_html/storage
 public_html/hot
-
-storage/*.key
-.env
-Homestead.yaml
-Homestead.json
 /.vagrant
-.phpunit.result.cache
-
-/public/build
-/storage/pail
-.env.backup
-.env.production
-.phpactor.json
-auth.json
->>>>>>> 31d2d485979461769a30dbe3f33089f012221f27

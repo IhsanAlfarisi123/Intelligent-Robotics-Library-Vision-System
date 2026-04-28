@@ -4,6 +4,7 @@ namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Facades\View;
+use Illuminate\Support\Facades\Schema;
 use App\Models\ScanLog;
 
 class AppServiceProvider extends ServiceProvider
@@ -18,7 +19,11 @@ class AppServiceProvider extends ServiceProvider
         // 🕒 Timezone Indonesia
         date_default_timezone_set('Asia/Jakarta');
 
-        // 📊 Global data
-        View::share('global_total_scans', ScanLog::count());
+        // 📊 Global data (AMAN)
+        if (Schema::hasTable('scan_logs')) {
+            View::share('global_total_scans', ScanLog::count());
+        } else {
+            View::share('global_total_scans', 0);
+        }
     }
 }

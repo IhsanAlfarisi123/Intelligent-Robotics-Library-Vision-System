@@ -24,9 +24,8 @@
 <div class="text-center mb-8">
 
     <!-- LOGO POLMAN -->
-   <img src="{{ Vite::asset('resources/images/polman-bandung.png') }}" 
-     class="w-28 md:w-32 mx-auto mb-5 drop-shadow-[0_0_15px_rgba(6,182,212,0.6)]">
-
+ <img src="('resources/images/polman-bandung.png')">
+     
     <div class="text-3xl mb-1"></div>
 
     <h2 class="text-xl tracking-widest text-cyan-400 font-semibold">
